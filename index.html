@@ -1,63 +1,90 @@
 <!DOCTYPE html>
-<!-- Indica que el documento está escrito en HTML5 -->
-
 <html lang="es">
-<!-- Define el idioma principal del sitio como español -->
-
 <head>
-  <meta charset="UTF-8">
-  <!-- Establece la codificación de caracteres como UTF-8, permitiendo tildes, ñ y otros símbolos -->
-
-  <title>Mi Portafolio</title>
-  <!-- Este es el texto que aparecerá en la pestaña del navegador -->
-
-  <link rel="stylesheet" href="style.css">
-  <!-- Conecta el archivo de estilos externo style.css para dar diseño al sitio -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carolina Ramírez Hernández · Ingeniería de Sistemas</title>
+<meta name="description" content="Estudiante de Ingeniería de Sistemas y Computación (UNAL). Tecnología con propósito: educación, liderazgo e impacto social.">
+<style>
+  :root{--bg:#f7f9fc;--card:#fff;--text:#1b2433;--muted:#5b6678;--accent:#1f5fbf;--line:#e1e7f0}
+  @media (prefers-color-scheme:dark){:root{--bg:#0f1520;--card:#171f2e;--text:#e8edf5;--muted:#9aa7bb;--accent:#6aa3ff;--line:#26314a}}
+  *{box-sizing:border-box}
+  body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
+  main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+  h1{font-size:2.1rem;margin:0 0 4px}
+  h2{font-size:1.2rem;color:var(--accent);margin:0 0 12px;letter-spacing:.02em}
+  .tagline{color:var(--muted);margin:0 0 20px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:20px}
+  ul{padding-left:20px;margin:0}
+  li{margin-bottom:8px}
+  a{color:var(--accent)}
+  .links a{display:inline-block;margin:0 14px 6px 0;font-weight:600}
+  .tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;margin:0 6px 6px 0;font-size:.9rem;color:var(--muted)}
+  footer{margin-top:32px;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
 </head>
-
 <body>
-  <!-- Aquí empieza el contenido visible de la página -->
-
+<main>
   <header>
-    <!-- Encabezado principal de la página -->
-
-    <h1>Hola, soy Carolina</h1>
-    <!-- Título principal, puede ser tu nombre o marca personal -->
-    <p>Desarrolladora web en formación</p>
-    <p>Estudiante de Ingeniería de Sistemas y Computación en la Universidad Nacional de Colombia</p>
-    <!-- Subtítulo o descripción corta sobre ti -->
+    <h1>Carolina Ramírez Hernández</h1>
+    <p class="tagline">Estudiante de Ingeniería de Sistemas y Computación · Universidad Nacional de Colombia, Bogotá</p>
+    <p class="links">
+      <a href="https://www.linkedin.com/in/[tu-perfil]">LinkedIn</a>
+      <a href="https://github.com/[tu-usuario]">GitHub</a>
+      <a href="mailto:[correo-profesional]">Correo</a>
+    </p>
   </header>
 
   <section>
-    <!-- Sección del cuerpo donde pondrás tus proyectos -->
-
-    <h2>Proyectos</h2>
-    <!-- Título secundario para esta sección -->
-
-    <p>Aquí irán mis proyectos destacados</p>
-    <!-- Texto provisional para cuando aún no has cargado tus proyectos -->
+    <h2>Sobre mí</h2>
+    <p>Estoy aprendiendo a ingeniar, y me gusta ser honesta con eso. Me mueve usar la tecnología con propósito: que la ingeniería sirva a comunidades concretas, especialmente en educación. Combino lo técnico con liderazgo, gestión de proyectos y trabajo transdisciplinar.</p>
+    <p>Ahora estoy fortaleciendo mi base técnica (datos, software e IA aplicada) para unirla con mi interés en producto y gestión.</p>
   </section>
+
   <section>
-    <!-- Sección del cuerpo donde pondrás tus proyectos -->
-
-    <h2>Intereses</h2>
-    <!-- Título secundario para esta sección -->
-
-    <p>Proximamente blogs sobre temas interesantes como fe, tecnología, educación, psicología y más.</p>
-    <!-- Texto provisional para cuando aún no has cargado tus proyectos -->
+    <h2>Lo que hago</h2>
+    <ul>
+      <li><strong>IEEE TEMS UNAL:</strong> presidenta del capítulo estudiantil. Coordinación de equipos, proyectos y espacios de formación.</li>
+      <li><strong>Representación estudiantil:</strong> representante ante el Comité Asesor de Ingeniería de Sistemas y Computación y el CREFI.</li>
+      <li><strong>CONEXA:</strong> [una frase: plataforma para centralizar información de comunidades estudiantiles].</li>
+      <li><strong>Semillero [SIMG / tecnologías humanitarias]:</strong> [una frase sobre lo que investigas].</li>
+      <li><strong>Proyecto de universidades (en construcción):</strong> buscador y guía de preparación, sin ánimo de lucro, hecho con datos abiertos.</li>
+    </ul>
   </section>
 
-  <footer>
-    <!-- Pie de página con tu información de contacto -->
+  <section>
+    <h2>Proyectos</h2>
+    <ul>
+      <li><strong>Aceleración NEON para imágenes médicas en el borde</strong> (Arquitectura de Computadores): comparación escalar vs. vectorial en Raspberry Pi, con enfoque humanitario. <a href="[enlace-repo]">Repositorio</a></li>
+      <li><strong>[Otro proyecto]:</strong> [descripción corta]. <a href="[enlace]">Ver</a></li>
+    </ul>
+  </section>
 
-    <p>Contáctame en: 
-      <a href="mailto:caramirezhe25@gmail.com">caramirezhe25@gmail.com</a>
-      <!-- Enlace que abre el correo electrónico al hacer clic -->
-    </p>
-    <p>Linkedin: 
-      <a href="https://www.linkedin.com/in/carolina-ram%C3%ADrez-hern%C3%A1ndez-77581b308/">Let's conect</a>
-      <!-- Enlace que abre el correo electrónico al hacer clic -->
-    </p>
-  </footer>
+  <section>
+    <h2>Habilidades</h2>
+    <div class="tags">
+      <span>Python</span><span>C/C++</span><span>Java</span><span>SQL</span>
+      <span>Git</span><span>Linux</span><span>Metodologías ágiles</span>
+      <span>Liderazgo de equipos</span><span>Gestión de proyectos</span>
+    </div>
+    <p class="tagline">Idiomas: español (nativo), inglés [nivel], portugués (en proceso).</p>
+  </section>
+
+  <section>
+    <h2>Fe y valores</h2>
+    <p>Soy miembro de la Iglesia Pentecostal Unida de Colombia (IPUC). Mi fe es la base de cómo entiendo el servicio, la constancia y el trabajo con otros, y la razón por la que busco que lo que construyo ayude a alguien.</p>
+  </section>
+
+  <section>
+    <h2>Hacia dónde voy</h2>
+    <ul>
+      <li>Intercambio académico en Brasil mediante el programa ESCALA.</li>
+      <li>Profundizar en datos, automatización y gestión de proyectos tecnológicos.</li>
+      <li>Crear herramientas y observatorios que conecten computación y sociedad.</li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Carolina Ramírez Hernández</footer>
+</main>
 </body>
 </html>
